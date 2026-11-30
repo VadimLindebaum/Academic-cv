@@ -1,13 +1,13 @@
 ---
-title: Pandas
-date: 2023-10-26
-external_link: https://github.com/pandas-dev/pandas
+title: Full-Stack Web Applications
+date: 2026-11-30
 tags:
-  - Hugo
-  - Wowchemy
-  - Markdown
+  - React
+  - Node.js
+  - Express
+  - REST APIs
+  - SQL
+  - Git
 ---
 
-Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures.
-
-<!--more-->
+Built responsive web applications with a React frontend and an Express backend, including user authentication, API integrations and data persistence. Structured code into modular components and separated backend layers while using Git for version control.
