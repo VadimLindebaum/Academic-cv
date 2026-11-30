@@ -31,7 +31,7 @@ sections:
 
         **Career objective:** Junior or trainee developer role, remote or hybrid within the EU.
 
-        **Contact:** [+372 5384 7282](tel:+37253847282) · [secretcoder@inbox.eu](mailto:secretcoder@inbox.eu)
+        **Contact:** [+372xxxxxxxx](tel:+372xxxxxxxx) · [secretcoder@inbox.eu](mailto:secretcoder@inbox.eu)
 
         **Portfolio:** [Hypereng](https://hypereng.netlify.app/) · [E-learning website](https://e-learning-website-html-css-beryl.vercel.app/) · [Portfolio website](https://my-portfolio-website-one-eosin.vercel.app/) · [Shuttle project](https://spaceshipspark.eu/Shuttle) · [Shopify preview](https://n4in-a34usq-z9.myshopify.com/)
     design:
