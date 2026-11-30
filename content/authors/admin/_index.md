@@ -15,7 +15,7 @@ profiles:
     label: Primary email
   - icon: phone
     url: 'tel:+372xxxxxxxx'
-    label: Phone
+    label: +372xxxxxxxx
   - icon: brands/github
     url: https://github.com/VadimLindebaum
     label: GitHub
