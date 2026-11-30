@@ -1,5 +1,5 @@
 ---
-title: ""
+title: "Vadim Lindebaum | Junior Full-Stack Developer"
 date: 2026-11-30
 type: landing
 design:
@@ -25,13 +25,15 @@ sections:
       title: "Junior Full-Stack Developer"
       subtitle: "React · Node.js · SQL"
       text: |-
-        I am a software development student at Tallinn College of Technology, building responsive web applications and backend services.
+        Based in Tallinn, Estonia. I am studying software development at Tallinn College of Technology and building web applications with React, JavaScript, Node.js, Express, REST APIs, JWT authentication and SQL databases.
 
-        My technical interests include React, JavaScript, Node.js, Express, REST APIs, JWT authentication and SQL databases. I also bring experience with technical security systems, troubleshooting and IT operations.
+        My background in technical security systems and IT operations has developed a careful, documentation-minded approach to debugging, reliability and independent work.
 
-        **Looking for:** junior or trainee developer opportunities, remote or hybrid within the EU.
+        **Career objective:** Junior or trainee developer role, remote or hybrid within the EU.
 
-        **Contact:** [secretcoder@inbox.eu](mailto:secretcoder@inbox.eu) · [GitHub](https://github.com/VadimLindebaum)
+        **Contact:** [+372 5384 7282](tel:+37253847282) · [secretcoder@inbox.eu](mailto:secretcoder@inbox.eu)
+
+        **Portfolio:** [Hypereng](https://hypereng.netlify.app/) · [E-learning website](https://e-learning-website-html-css-beryl.vercel.app/) · [Portfolio website](https://my-portfolio-website-one-eosin.vercel.app/) · [Shuttle project](https://spaceshipspark.eu/Shuttle) · [Shopify preview](https://n4in-a34usq-z9.myshopify.com/)
     design:
       columns: "1"
   - block: collection
