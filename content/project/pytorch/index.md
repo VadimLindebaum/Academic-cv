@@ -1,13 +1,11 @@
 ---
-title: PyTorch
-date: 2023-10-26
-external_link: https://github.com/pytorch/pytorch
+title: TTK FAQ & Notification Chatbot
+date: 2026-11-30
 tags:
-  - Hugo
-  - Wowchemy
-  - Markdown
+  - JavaScript
+  - Node.js
+  - APIs
+  - System design
 ---
 
-PyTorch is a Python package that provides tensor computation (like NumPy) with strong GPU acceleration.
-
-<!--more-->
+Academic project: designed a chatbot to answer common student questions and deliver institutional notifications automatically. Defined requirements, system architecture and conversation flows with a focus on usability and maintainability.
