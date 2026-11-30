@@ -4,6 +4,7 @@ first_name: Vadim
 last_name: Lindebaum
 superuser: true
 highlight_name: true
+avatar: avatar.jpg
 role: Junior Full-Stack Developer
 organizations:
   - name: Tallinn College of Technology
