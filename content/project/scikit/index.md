@@ -1,13 +1,10 @@
 ---
-title: scikit-learn
-date: 2023-10-26
-external_link: https://github.com/scikit-learn/scikit-learn
+title: Educational Resource Platform
+date: 2026-11-30
 tags:
-  - Hugo
-  - Wowchemy
-  - Markdown
+  - JavaScript
+  - Web technologies
+  - Education
 ---
 
-scikit-learn is a Python module for machine learning built on top of SciPy and is distributed under the 3-Clause BSD license.
-
-<!--more-->
+Created structured digital learning resources for students and educators, improving navigation and content organization.
