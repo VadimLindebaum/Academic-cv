@@ -14,7 +14,7 @@ profiles:
     url: 'mailto:secretcoder@inbox.eu'
     label: Primary email
   - icon: phone
-    url: 'tel:+37253847282'
+    url: 'tel:+372xxxxxxxx'
     label: Phone
   - icon: brands/github
     url: https://github.com/VadimLindebaum
