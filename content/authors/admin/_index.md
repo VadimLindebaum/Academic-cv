@@ -13,12 +13,6 @@ profiles:
   - icon: at-symbol
     url: 'mailto:secretcoder@inbox.eu'
     label: Primary email
-  - icon: at-symbol
-    url: 'mailto:vadlind@gmail.com'
-    label: Gmail
-  - icon: at-symbol
-    url: 'mailto:vadlind@icloud.com'
-    label: iCloud email
   - icon: phone
     url: 'tel:+37253847282'
     label: Phone
